@@ -8,7 +8,7 @@ Welkom op de Wiki van Ilan & Thomas over de PO "Arduino". Op deze wiki kunt u ee
 *  Voetgangers opdracht: Ilan
 *  Buslijn opdracht: Ilan
 *  Wiki: Thomas
-*  Pinout: Thomas
+*  Pinout: Ilan
 *  Issues & Taakverdeling: Thomas
 *  Commits & beschrijvingen: Thomas
 
