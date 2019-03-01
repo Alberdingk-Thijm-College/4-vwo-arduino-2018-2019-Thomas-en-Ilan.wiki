@@ -1,5 +1,5 @@
 Pinout Kruispunt (Zonder voetgangerspad en buslijn)
 
-![](file:///Users/gebruiker/Desktop/Voetgangers)Opdracht/Schermafbeelding%202019-03-01%20om%2018.08.45.png)
+![](https://cdn.discordapp.com/attachments/522497765872500746/551109491396182016/Schermafbeelding_2019-03-01_om_00.52.46.png)
 
-![](file:///Users/gebruiker/Desktop/Basis_Opdracht/Schermafbeelding%202019-03-01%20om%2000.52.46.png)
+![](https://cdn.discordapp.com/attachments/522497765872500746/551109521456627738/Schermafbeelding_2019-03-01_om_18.08.45.png)
